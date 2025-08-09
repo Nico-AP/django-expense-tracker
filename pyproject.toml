@@ -3,18 +3,18 @@ requires        = ["setuptools>=61.0.0", "wheel"]
 build-backend   = "setuptools.build_meta"
 
 [project]
-name = "example-name"
+name = "django-expense-tracker"
 version = "1.0.0"
-description = "This is just an example."
+description = "This is an Expense Tracker App for Django."
 readme = "README.md"
-authors = [{ name = "Some Name", email = "some@mail.com" }]
+authors = [{ name = "Nico Pfiffner", email = "nico-ap.gh@proton.me" }]
 license = "MIT"
 license-files = ["LICENSE"]
 classifiers = [
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
 ]
-keywords = ["some", "fancy", "keywords"]
+keywords = ["Django", "finance", "personal", "expenses", "tracker", "expense tracker"]
 dependencies = [
     "django >= 5.2"
 ]
@@ -24,7 +24,7 @@ requires-python = ">=3.9"
 dev = ["python-dotenv"]
 
 [project.urls]
-Homepage = "https://some-url.com"
+Homepage = "https://https://github.com/Nico-AP/django-expense-tracker"
 
 [tool.setuptools.packages.find]
 exclude = ["example_project"]

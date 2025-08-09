@@ -7,7 +7,7 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 REPO_DIR = BASE_DIR.parent
-PACKAGE_APP_DIR = REPO_DIR / 'package_app'
+PACKAGE_APP_DIR = REPO_DIR / 'expense_tracker'
 
 # Add the package_app directory to the Python path
 sys.path.append(str(REPO_DIR))
@@ -40,8 +40,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    # Added the package app.
-    'package_app',
+    # Added the expense tracker app.
+    'expense_tracker',
 ]
 
 MIDDLEWARE = [

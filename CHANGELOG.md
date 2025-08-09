@@ -1,23 +1,5 @@
-# Changelog for Package App 
+# Changelog for Django Expense Tracker
 
+## v1.0.0 (xxxx-xx-xx)
 
-## v1.1.0 (2025-08-13)
-
-### Added
-- {description}
-
-### Fixed
-- {description}
-
-### Improved
-- {description}
-
-### Technical Notes
-- {description}
-
-### Migration Guide
-- {description}
-
-## v1.0.0 (2025-07-31)
-
-This is the initial release of the "Release App."
+This will be the initial release of the "Django Expense Tracker."
